@@ -20,7 +20,7 @@ build-options:
   build-args:
     - --share=network
   env:
-    RUST_BACKTRACE: 1
+    RUST_BACKTRACE: "1"
     RUST_LOG: devtoolbox=debug
 
 cleanup:
