@@ -55,7 +55,7 @@ modules:
         CARGO_NET_OFFLINE: 'true'
     sources:
       - cargo-sources.json
-      - type: archive
+      - type: git
         url: https://github.com/aleiepure/devtoolbox.git
         tag: "v2.0.0"
         commit: "8da13152091783f9ad65c2992c6101a4fc8865d4"
